@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TPVInterfaz.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d82f9bd8dfcedf2b2a3e2b4b14a567cbc1356b05")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de8b1e6eeaae7224b0b327e1fd762f2c0facfbd1")]
 [assembly: System.Reflection.AssemblyProductAttribute("TPVInterfaz.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TPVInterfaz.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
