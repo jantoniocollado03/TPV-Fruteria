@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TPVAvalonia", "TPVAvalonia\TPVAvalonia.csproj", "{7B8FD675-871A-4F8E-A51E-CD03005D4038}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TPVAvalonia.Consola", "TPVAvalonia.Consola\TPVAvalonia.Consola.csproj", "{7B8FD675-871A-4F8E-A51E-CD03005D4038}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
