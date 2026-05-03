@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TPVAvalonia.Consola")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f7223d1e134c4184c64ab4abf81bc063827f726")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d82f9bd8dfcedf2b2a3e2b4b14a567cbc1356b05")]
 [assembly: System.Reflection.AssemblyProductAttribute("TPVAvalonia.Consola")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TPVAvalonia.Consola")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,4 +8,8 @@
         <RootNamespace>TPVAvalonia</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Avalonia.Controls.DataGrid" Version="11.3.12" />
+    </ItemGroup>
+
 </Project>

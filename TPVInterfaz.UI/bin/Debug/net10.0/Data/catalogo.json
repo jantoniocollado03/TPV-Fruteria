@@ -1,0 +1,17 @@
+[
+  {
+    "Codigo": "001",
+    "Nombre": "Caf\u00E9",
+    "Precio": 1.50
+  },
+  {
+    "Codigo": "003",
+    "Nombre": "Caf\u00E9",
+    "Precio": 2
+  },
+  {
+    "Codigo": "002",
+    "Nombre": "Manzana",
+    "Precio": 3.75
+  }
+]
